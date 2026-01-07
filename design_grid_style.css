@@ -1,0 +1,235 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap'); */
+
+body {
+  font-family: 'Arial', sans-serif;
+}
+
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:250px 1fr;
+    grid-template-areas:
+    "navbar navbar"
+    "sidebar main"
+    "sidebar footer"
+    ;
+    grid-template-rows: auto 1fr auto;
+
+}
+nav{
+    grid-area: navbar;
+    padding: 1rem;
+    background-color: white;
+}
+aside{
+    grid-area:sidebar;
+    background-color: #2C3B52;
+    display:flex;
+    flex-direction: column;
+    gap:1rem;
+}
+main{
+    grid-area:main;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 150px;
+   grid-template-areas: 
+   "box1 box2 box3 box4"  ;
+   gap:10px;
+   padding: 3rem 2rem 0 2rem;
+   background-color: #EBF1EF;
+}
+
+.container{
+    display:flex;
+    position:relative;
+    align-items: center;
+
+}
+.menu{
+    width:22px;
+    height:22px;
+    margin-left:1.2rem;
+}
+.corn{
+      width:22px;
+    height:30px;
+    
+}
+.cor{
+    display:flex;
+    justify-content: flex-end;
+    gap:20px;
+    position:absolute;
+    right:0;
+    margin-right: 16px;
+}
+
+.logo{
+  width:250px;
+  display: flex;
+  justify-content: center;
+  font-size: larger;
+}
+
+.profile{
+     width:250px;
+    height:150px;
+    display:flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    margin-bottom:20px
+}
+/* img{
+     width:70px;
+  height:70px;
+  border:2px;
+  border-radius:50%;
+   margin-left: 5px;
+  margin-top:5px;
+} */
+.border{
+      width:80px;
+  height:80px;
+  border:2px solid white;
+  border-radius:50%;
+  margin-top:20px;
+    background: url("profile.jpg");
+    background-size: cover;
+    
+
+}
+.lor{
+    font-size: 0.8rem;
+    text-align: center;
+    color:#EBF1EF;
+}
+
+ li {
+  list-style-type: none;
+  color: #EBF1EF;
+
+  display: flex;              /* Arrange children in row */
+  align-items: center;        /* Vertically center */
+  padding-right: 10px;        /* Optional: space from edge */
+}
+
+li a {
+  color: #EBF1EF;
+  font-size: 20px;
+  text-decoration: none;
+  margin-left: 10px;          /* Space between icon and link */
+}
+
+.right-arrow {
+  margin-left: auto;          /* Push the arrow to the far right */
+}
+
+#box1{
+  background-color: #C02E91;
+   grid-area:box1;
+ 
+}
+#box2{
+   background-color: purple ;
+   grid-area:box2;
+}
+#box3{
+  background-color: #00457E;
+  grid-area:box3;
+}
+#box4{
+  background-color: #51D1EC;
+  grid-area:box4;
+}
+#box1,#box2,#box3,#box4{
+  display:flex;
+  align-items: center;
+}
+.bene{
+  margin-left: 10px;
+font-size: 50px;
+color:white;
+}
+p,h2{
+  font-size: 20px;
+  color:#EBF1EF;
+  margin:0;
+  padding:0;
+}
+.four{
+  align-self: flex-start;
+}
+
+.icon{
+  width:70px;
+  height:150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+
+}
+.content{
+  width:150px;
+  height:150px;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  gap:5px;
+}
+.line-bar {
+  position: relative;
+  display: block;
+  height: 4px;              /* height of grey line */
+  background-color: grey;   /* background grey line */
+  border-radius: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.line-bar::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 75%;               /* adjust how much white covers */
+  background-color: white;
+  border-radius: 10px;
+
+}
+#credit{
+  font-size: 40px;
+}
+
+.side li {
+  display: grid;
+  grid-template-columns: 25px 1fr 25px; /* icon, text, arrow */
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  color: white;
+  cursor: pointer;
+}
+
+.side{
+  display: flex;
+  flex-direction: column;
+  gap:20px;
+}
+
+.bo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+}

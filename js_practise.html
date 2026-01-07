@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        .faq{
+            margin:auto;
+            max-width:1000px;
+            
+            margin-top:50px;
+           
+        }
+        .faqitems{
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            cursor: pointer;
+        }
+        .faqitems h3{
+            background-color: lightgreen;
+            padding:20px 0;
+            position: relative;
+        }
+        .faqitems p{
+            font-size:20px;
+            display:none;
+            line-height:30px;
+        }
+        .faqitems span{
+            position:absolute;
+            right:10px;
+            
+        }
+        .showans{
+            display:block !important
+        }
+    </style>
+</head>
+
+<body>
+    <div class="faq">
+        <div class="faqitems">
+            <h3>Hi how are you whats up <span>+</span></h3>
+            <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam modi quibusdam porro aspernatur at saepe totam voluptatem sunt possimus et, suscipit error ut facere labore ab magnam mollitia sint nulla.</p>
+        </div>
+        <div class="faqitems">
+            <h3>Hi how are you whats up <span>+</span></h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam modi quibusdam porro aspernatur at saepe totam voluptatem sunt possimus et, suscipit error ut facere labore ab magnam mollitia sint nulla.</p>
+        </div>
+        <div class="faqitems">
+            <h3>Hi how are you whats up <span>+</span></h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam modi quibusdam porro aspernatur at saepe totam voluptatem sunt possimus et, suscipit error ut facere labore ab magnam mollitia sint nulla.</p>
+        </div>
+        <div class="faqitems">
+            <h3>Hi how are you whats up <span>+</span></h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam modi quibusdam porro aspernatur at saepe totam voluptatem sunt possimus et, suscipit error ut facere labore ab magnam mollitia sint nulla.</p>
+        </div>
+    </div>
+
+
+
+    <script>
+        let allques = document.querySelectorAll(".faqitems h3")
+
+        allques.forEach((item)=>{
+        
+            item.addEventListener("click",()=>{
+                    if(item.lastElementChild.innerHTML=="+"){
+                item.lastElementChild.innerHTML="-"
+            }
+            else{
+                item.lastElementChild.innerHTML="+"
+            }
+            
+                item.nextElementSibling.classList.toggle("showans")
+            })
+        })
+
+    </script>
+</body>
+</html>

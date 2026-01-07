@@ -1,0 +1,163 @@
+#container{
+    width:100vw;;
+    height:100vh;
+   background: linear-gradient(to bottom right,#C02E91 ,#51D1EC);
+    display: flex;
+    
+}
+#inner{
+    width:80vw;
+    height:80vh;
+    margin-left: auto;
+    margin-right: auto;
+    align-self:center;
+    display: flex; /* places children side by side */
+  justify-content: space-between; /* optional: adds space between them */
+  align-items: center; /* optional: vertically align */
+}
+#one, #two {
+  width: 50%; /* or adjust as needed */
+  box-sizing: border-box; /* ensures padding/border don't overflow width */
+}
+
+
+#one{
+    background-color:white ;
+    width:40vw;
+    height:80vh;
+    display:flex;
+    flex-flow:column wrap;
+}
+
+h1{
+    text-align: center;
+    font-size:100px ;
+
+}
+input{
+    margin-left: auto;
+    margin-right: auto;
+    width:70%;
+    height: 10%;
+    /* border:2px solid black; */
+}
+button{
+    margin-left: auto;
+    margin-right: auto;    
+     width:70%;
+    height: 10%;
+    background-color: #78278D;
+    color:white;
+    font-size: x-large;
+    border:0;
+}
+.input-box input::placeholder {
+  color: #333333;
+  opacity: 1;
+  font-size: large;
+}
+
+.register {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-size: large;
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+#registerr{
+ margin-top: 20px;
+}
+#here{
+ text-decoration: none;
+ color: #205A8F;
+  margin-top: 10px;
+
+}
+#master{
+color:white;
+font-size:50px;
+/* margin-left: 50px; */
+margin: 10px 0;
+ max-width: 80%;    /* ✅ prevents stretching too wide */
+  text-align: left; 
+
+
+}
+#lorem{
+ /* margin-left: 50px; */
+ font-size:30px;
+ color: white;
+ margin: 10px 0;
+ max-width: 80%;    /* ✅ prevents stretching too wide */
+  text-align: left; 
+
+}
+
+#two {
+    position: relative;              /* ✅ Required for absolute child */
+    width: 40vw;
+    height: 80vh;
+    background-image: 
+      linear-gradient(to bottom, #51D1EC, #C02E91),
+      url("bussiness.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-blend-mode: multiply;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;               /* ✅ Prevent overflow issues */
+   
+}
+
+#hii {
+    position: absolute;             /* ✅ Position within #two */
+    bottom: 10px;
+    right: 10px;
+    font-size: 20px;
+    color: white;
+    margin: 0;                      /* ✅ Remove extra margin if any */
+    padding: 0;
+    margin-right: 20px;
+}
+
+
+
+.input-box {
+  display: flex;
+  width: 70%;
+  height: 10%; /* You can increase/decrease this */
+  margin: 10px auto;
+  border: 1px solid #ccc;
+  overflow: hidden;
+  background-color: white;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.icon-area {
+  width: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-area svg {
+  width: 20px;
+  height: 20px;
+  fill: #333;
+}
+
+.input-box input {
+  width: 90%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 10px;
+  line-height: 1;
+  box-sizing: border-box;
+}
+
